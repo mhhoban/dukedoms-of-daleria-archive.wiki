@@ -1,6 +1,3 @@
-#Roadmap:
+#Dukedoms of Daleria - Archive
 
-##M1:
-Basic listing of game cards
-Endpoint to serve list of all available cards
-Endpoint to serve specific list of cards
+The microservice that keeps track of what cards are available for play.
